@@ -8,10 +8,10 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('base');
+  protected readonly title = signal('my-app');
 
   ngOnInit() {
     console.log('pepe');
-    
+
   }
 }

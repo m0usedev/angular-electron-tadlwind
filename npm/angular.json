@@ -13,7 +13,7 @@
     "@schematics/angular:directive": { "skipTests": true }
   },
   "projects": {
-    "base": {
+    "my-app": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -33,7 +33,9 @@
             ],
             "styles": [
               "src/styles.css"
-            ]
+            ],
+            "baseHref": "./",
+            "deployUrl": "./"
           },
           "configurations": {
             "production": {
@@ -49,7 +51,9 @@
                   "maximumError": "8kB"
                 }
               ],
-              "outputHashing": "all"
+              "outputHashing": "all",
+              "baseHref": "./",
+              "deployUrl": "./"
             },
             "development": {
               "optimization": false,
@@ -63,10 +67,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "base:build:production"
+              "buildTarget": "my-app:build:production"
             },
             "development": {
-              "buildTarget": "base:build:development"
+              "buildTarget": "my-app:build:development"
             }
           },
           "defaultConfiguration": "development"

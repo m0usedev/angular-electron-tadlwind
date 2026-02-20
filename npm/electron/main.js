@@ -18,7 +18,7 @@ function createWindow() {
     win.webContents.openDevTools();
   } else {
     // PROD: carga Angular desde archivos (file://)
-    win.loadFile(path.join(__dirname, "..", "dist", "mi-app", "browser", "index.html"));
+    win.loadFile(path.join(__dirname, "..", "dist", "my-app", "browser", "index.html"));
   }
 }
 
